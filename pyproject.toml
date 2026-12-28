@@ -1,0 +1,21 @@
+#このファイルでは環境や設定について書き記す
+#https://packaging.python.org/ja/latest/guides/writing-pyproject-toml/
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "fluid_sim"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+"numpy",
+"matplotlib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
